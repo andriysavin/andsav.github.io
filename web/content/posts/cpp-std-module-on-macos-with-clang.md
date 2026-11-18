@@ -2,6 +2,8 @@
 date = '2026-04-28T00:00:00Z'
 lastmod = '2026-11-07T00:00:00Z'
 title = 'C++ std module on macOS with Clang'
+description = 'Where the C++ std (libc++) module is on macOS and how to compile your own std module using LLVM Clang compiler.'
+summary = 'Where C++ std (libc++) module is on macOS and how to compile your own std module using LLVM Clang compiler.'
 categories = ["C++"]
 tags = ['C++', 'Clang', 'LLVM', 'module']
 +++

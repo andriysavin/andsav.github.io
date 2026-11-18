@@ -6,7 +6,14 @@ theme = 'papermod'
   defaultTheme = "auto"
   ShowCodeCopyButtons = true
   subtitle = "Andriy Savin's tech blog"
+  
+  # Add author meta tag, can appear in posts as well.
+  author = 'Andriy Savin'
+  
   comments = true
+
+  # Hide author from post headers. Preserves in meta tag.
+  hideAuthor = true
   
   [params.homeInfoParams]
     Title = 'Welcome to my tech blog!'
